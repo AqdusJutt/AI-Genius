@@ -1,0 +1,149 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "AI-Genius SaaS API",
+  "dateExported": "2026-06-04T00:00:00.000Z",
+  "version": "1.1",
+  "folders": [],
+  "requests": [
+    {
+      "containerId": "",
+      "sortNum": 10000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "1. Register Free User",
+      "url": "http://localhost:5000/api/auth/register",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"fullName\": \"New Free User\",\n  \"email\": \"newfree@aigenius.com\",\n  \"password\": \"FreeUser@123\",\n  \"role\": \"Free_User\"\n}"
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 20000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "2. Login Free User",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"newfree@aigenius.com\",\n  \"password\": \"FreeUser@123\"\n}"
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 30000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "3. Get My Profile (Me)",
+      "url": "http://localhost:5000/api/auth/me",
+      "method": "GET",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 40000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "4. Execute Free Model",
+      "url": "http://localhost:5000/api/ai/free-model",
+      "method": "GET",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 50000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "5. Execute Premium Model (Fails for Free User)",
+      "url": "http://localhost:5000/api/ai/premium-model",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 60000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "6. Login Admin User",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"admin@aigenius.com\",\n  \"password\": \"Admin@123\"\n}"
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 70000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "7. Execute Premium Model (Succeeds for Admin)",
+      "url": "http://localhost:5000/api/ai/premium-model",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 80000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "8. Purge Cache (Succeeds for Admin)",
+      "url": "http://localhost:5000/api/ai/purge-cache",
+      "method": "DELETE",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 90000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "9. Refresh Access Token",
+      "url": "http://localhost:5000/api/auth/refresh",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    },
+    {
+      "containerId": "",
+      "sortNum": 100000,
+      "headers": [],
+      "colId": "ai-genius-saas-api",
+      "name": "10. Logout User",
+      "url": "http://localhost:5000/api/auth/logout",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": ""
+      },
+      "tests": []
+    }
+  ]
+}
